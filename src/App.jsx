@@ -67,7 +67,6 @@ const App = () => {
                             <p>Đam mê xây dựng giao diện web hiện đại, tối ưu trải nghiệm người dùng.</p>
                             <div className="hero-buttons">
                                 <a href="#projects" onClick={(e) => scrollToSection(e, 'projects')} className="btn btn-primary">Xem dự án <i className="fas fa-arrow-right"></i></a>
-                                <a href="https://drive.google.com/file/d/1Nsf7-zeKkJILnM7gUyV87_zGhsmETzkt/view" target="_blank" rel="noopener noreferrer" className="btn btn-outline"><i className="fas fa-file-pdf"></i> Xem CV</a>
                                 <a href="#contact" onClick={(e) => scrollToSection(e, 'contact')} className="btn btn-outline">Liên hệ ngay</a>
                             </div>
                         </div>
@@ -97,15 +96,15 @@ const App = () => {
                         <div className="projects-grid">
                             <div className="project-card">
                                 <div className="project-img">
-                                    <img src="/img/image.png" alt="Shop Mã Nguồn" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                    <img src="/img/image.png" alt="Houzing" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                                 </div>
                                 <div className="project-info">
-                                    <h3>Shop Mã Nguồn</h3>
-                                    <p>Nơi bán và chia sẻ mã nguồn.</p>
+                                    <h3>Houzing</h3>
+                                    <p>Nền tảng bất động sản.</p>
                                     <div className="project-tags">
                                         <span>Nodejs</span>
                                     </div>
-                                    <a href="https://shop.dungkon.xyz/" className="project-link">Demo <i className="fas fa-external-link-alt"></i></a>
+                                    <a href="https://80-sigma.vercel.app/" className="project-link">Demo <i className="fas fa-external-link-alt"></i></a>
                                 </div>
                             </div>
                         </div>
